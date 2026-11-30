@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.3](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.2...v0.3.3) (2026-11-30)
+
+
+### Dependency Updates
+
+* bump distroless/static-debian13 from `aafe993` to `8ce6dd8` in the base-images group ([#194](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/194)) ([36f8aa8](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/36f8aa8f6e8885d8e0f11af507e2f544b389d39e))
+* bump k8s.io modules to v0.37.3 ([#195](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/195)) ([dd61539](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/dd615393c3a54e6593ad95f8f539116b6b4b12b5))
+
 ## [0.3.2](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.1...v0.3.2) (2026-11-19)
 
 
