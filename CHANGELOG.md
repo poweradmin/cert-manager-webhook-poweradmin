@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.4](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.3...v0.3.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **helm:** use ECDSA P-256 keys for the webhook CA and serving certificates ([2fed402](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/2fed402c46c0ca3bc181df0f58369dafd3b6d412))
+
+
+### Documentation
+
+* note the certificate re-issue when upgrading to 0.3.4 ([4f5c5b1](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/4f5c5b1a7797c8f6cfcb53cd8f1e3300d218478a))
+
 ## [0.3.3](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.2...v0.3.3) (2026-11-30)
 
 
