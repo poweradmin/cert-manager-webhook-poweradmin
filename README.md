@@ -143,6 +143,15 @@ spec:
 | `ttl`                  | No       | `120`   | TTL for TXT records in seconds            |
 | `insecure`             | No       | `false` | Skip TLS verification for PowerAdmin API  |
 
+## Upgrading to 0.3.4
+
+- **Webhook certificates switch to ECDSA P-256.** The chart's self-signed CA
+  and serving certificate were RSA 2048; on upgrade cert-manager re-issues
+  both. While the pod picks up the new serving certificate the webhook can be
+  unavailable for about a minute, and challenges in that window are retried.
+  If it persists, restart the webhook:
+  `kubectl -n cert-manager rollout restart deployment -l app=cert-manager-webhook-poweradmin`.
+
 ## Upgrading to 0.3.x
 
 - **API v1 is no longer supported.** Remove `apiVersion: "v1"` from your
