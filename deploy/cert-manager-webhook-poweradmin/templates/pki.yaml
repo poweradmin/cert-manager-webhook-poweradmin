@@ -34,6 +34,10 @@ spec:
     name: {{ include "cert-manager-webhook-poweradmin.selfSignedIssuer" . }}
   commonName: "ca.cert-manager-webhook-poweradmin.cert-manager"
   isCA: true
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+    rotationPolicy: Always
 
 ---
 
@@ -70,6 +74,10 @@ spec:
   duration: 8760h # 1y
   issuerRef:
     name: {{ include "cert-manager-webhook-poweradmin.rootCAIssuer" . }}
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+    rotationPolicy: Always
   dnsNames:
   - {{ include "cert-manager-webhook-poweradmin.fullname" . }}
   - {{ include "cert-manager-webhook-poweradmin.fullname" . }}.{{ .Release.Namespace }}
