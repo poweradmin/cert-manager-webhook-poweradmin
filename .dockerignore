@@ -29,6 +29,7 @@ LICENSE
 # AI assistant files
 CLAUDE.md
 AGENTS.md
+CLAUDE.local.md
 GEMINI.md
 
 # Build config (not needed inside image)

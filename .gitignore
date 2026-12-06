@@ -20,8 +20,7 @@ vendor/
 .gocache*/
 .gopath*/
 
-# AI assistant instruction files
-AGENTS.md
-CLAUDE.md
+# Local AI assistant files (AGENTS.md and CLAUDE.md are tracked)
+CLAUDE.local.md
 GEMINI.md
 .claude/
