@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.4...v0.3.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update Go and x/net for security fixes ([#202](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/202)) ([108ce13](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/108ce1314cd7612a7cd75743bcb9e74977c1a01a))
+
 ## [0.3.4](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.3...v0.3.4) (2026-12-06)
 
 
