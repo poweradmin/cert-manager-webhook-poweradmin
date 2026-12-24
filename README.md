@@ -42,8 +42,14 @@ Multi-platform images (amd64/arm64) are published on each release:
 ```bash
 helm install cert-manager-webhook-poweradmin oci://ghcr.io/poweradmin/charts/cert-manager-webhook-poweradmin \
   --namespace cert-manager \
-  --set groupName=acme.yourdomain.com
+  --set groupName=acme.yourdomain.com \
+  --set 'rbac.secretReader.secretNames={poweradmin-api-key}'
 ```
+
+`rbac.secretReader.secretNames` limits the webhook to the listed API key
+Secrets. List every Secret your issuers reference through `apiKeySecretRef`;
+challenges that need an unlisted one fail. Without it, the webhook can read any
+Secret in the cert-manager namespace.
 
 ### Using Helm (Local Chart)
 
@@ -81,10 +87,10 @@ stringData:
 > **Note:** The webhook can only read Secrets in the cert-manager namespace by
 > default (`certManager.namespace`, covers ClusterIssuers). If a namespaced
 > Issuer references a Secret in another namespace, add that namespace to the
-> chart value `rbac.secretReader.additionalNamespaces`. You can further restrict
-> access to specific Secret names with `rbac.secretReader.secretNames`, or
-> restore the previous cluster-wide access with
-> `rbac.secretReader.clusterScope=true` (not recommended).
+> chart value `rbac.secretReader.additionalNamespaces`. If you set
+> `rbac.secretReader.secretNames`, as in the install example, include the name of
+> this Secret. `rbac.secretReader.clusterScope=true` restores the previous
+> cluster-wide access (not recommended).
 
 ### 2. Configure ClusterIssuer
 
