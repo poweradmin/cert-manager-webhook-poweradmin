@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.6](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.5...v0.3.6) (2026-12-25)
+
+
+### Dependency Updates
+
+* bump alpine from 3.24.4 to 3.25.1 in the base-images group across 1 directory ([#200](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/200)) ([41c7d14](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/41c7d14e0348a0e3296275c01346652b82e77be0))
+* bump cert-manager to v1.22.0 and k8s.io modules to v0.37.4 ([#207](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/207)) ([cd2c18f](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/cd2c18fd698dd238593bcd7584b1987d7d97940c))
+
+
+### Documentation
+
+* limit Secret access to the API key in the install example ([#205](https://github.com/poweradmin/cert-manager-webhook-poweradmin/issues/205)) ([796860e](https://github.com/poweradmin/cert-manager-webhook-poweradmin/commit/796860e47cf229bf1d64ce48c70002f4c000dcee))
+
 ## [0.3.5](https://github.com/poweradmin/cert-manager-webhook-poweradmin/compare/v0.3.4...v0.3.5) (2026-12-24)
 
 
