@@ -11,6 +11,12 @@ updates:
     # to reduce exposure to compromised/yanked supply-chain releases.
     cooldown:
       default-days: 3
+    # cert-manager v1.22 builds against k8s.io v0.37; a newer minor breaks lint.
+    # Remove this once cert-manager moves to v0.38.
+    ignore:
+      - dependency-name: "k8s.io/*"
+        update-types:
+          - "version-update:semver-minor"
     # These families release in lockstep, so merging one per-module PR drags
     # the siblings in via go mod tidy and leaves the rest as superseded
     # conflicts. Batch each family; other deps keep their own changelog entry.
